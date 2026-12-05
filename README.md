@@ -1,5 +1,5 @@
 
-<h2 align="center">Hey, I'm Naveen Raj B 👋</h2>
+<h2 align="center">I'm Naveen Raj B</h2>
 
 <p align="center">
   <b>AI and Data Science Undergraduate | Full Stack Developer Intern</b>
@@ -123,19 +123,11 @@ Currently, I am focused on strengthening my expertise in **Java Spring Boot, Rea
 
 ---
 
-# Let's Connect
 
 <p align="center">
-  <a href="https://github.com/Naveen-Raj0805">
-    <img src="https://img.shields.io/badge/GitHub-Naveen--Raj0805-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/naveen-raj-b-4b74b4331/">
-    <img src="https://img.shields.io/badge/LinkedIn-Naveen_Raj_B-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:naveen.babu0805@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+  <img src="https://streak-stats.demolab.com?user=Naveen-Raj0805&theme=dark&hide_current_streak=true&hide_border=true&card_width=330"/>
 </p>
+
 
 <p align="center">
   <i>Building intelligent solutions | Engineering scalable applications | Learning continuously</i>
