@@ -19,18 +19,18 @@
 
 ---
 
+
 # About Me
 
-I am an Artificial Intelligence and Data Science engineering student with a strong interest in Java Full Stack Development and intelligent software solutions. I focus on building scalable web applications, developing efficient backend systems, and applying AI technologies to solve real-world challenges.
+- B.Tech Artificial Intelligence & Data Science student @ Karpagam College of Engineering.
+- Currently working as a **Java Full Stack Developer Intern** at E-Cell, Karpagam College of Engineering.
+- Experienced in building backend applications using **Java, Spring Boot, REST APIs, and Spring Data JPA**.
+- Developed an **AI-based Cold Storage Monitoring System** with real-time monitoring and spoilage risk prediction.
+- Worked on **HearTrust 2.0**, an AI-powered cybersecurity platform integrating BERT and LCNN.
+- Interested in Full Stack Development, Machine Learning, and intelligent software solutions.
+- Continuously strengthening my skills in Data Structures & Algorithms and problem-solving.
+- Actively participating in hackathons and exploring innovative technology solutions.
 
-Currently, I am focused on strengthening my expertise in **Java Spring Boot, React, RESTful APIs, and database management**. I enjoy building secure backend architectures and transforming real-world problems into practical, intelligent software solutions.
-
-### Current Focus & Goals
-
-* Developing scalable applications using Java Spring Boot and React.
-* Enhancing expertise in backend engineering, RESTful APIs, and database management.
-* Exploring Machine Learning and AI-driven application development.
-* Strengthening Data Structures & Algorithms and problem-solving capabilities.
 
 ---
 
