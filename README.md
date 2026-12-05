@@ -1,6 +1,6 @@
 # Hi, I'm Naveen Raj B
 
-### Java Full Stack Developer | AI & Data Science Enthusiast
+### Full Stack Developer | AI & Data Science Enthusiast
 
 ---
 
