@@ -1,5 +1,5 @@
 
-<h2 align="center">I'm Naveen Raj B</h2>
+<h2 align="center">I'm Naveen Raj</h2>
 
 <p align="center">
   <b>AI and Data Science Undergraduate | Full Stack Developer Intern</b>
