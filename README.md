@@ -20,7 +20,7 @@
 ---
 
 
-### About Me
+# About Me
 
 - B.Tech Artificial Intelligence & Data Science student @ Karpagam College of Engineering.
 - Currently working as a **Java Full Stack Developer Intern** at E-Cell, Karpagam College of Engineering.
@@ -34,7 +34,7 @@
 
 ---
 
-### Achievements & Highlights
+# Achievements & Highlights
 
 <p align="center">
   <img src="https://img.shields.io/badge/Project_Viksit_Bharat_2026-National_Finalist-blue?style=flat-square"/>
